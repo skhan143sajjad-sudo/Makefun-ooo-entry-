@@ -1,0 +1,13 @@
+{
+  "model": "Muse Spark 1.3",
+  "modelId": "muse-spark-1.3",
+  "sessions": [
+    {
+      "id": "session-1",
+      "file": "session-1.md",
+      "model": "Muse Spark 1.3",
+      "modelId": "muse-spark-1.3",
+      "title": "Makefun OOO entry"
+    }
+  ]
+}
